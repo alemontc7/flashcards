@@ -1,0 +1,17 @@
+.controls__search{
+  display: flex;
+  align-items: stretch;
+}
+
+.controls__input{
+  width: clamp(14rem, 28vw, 28rem);
+  padding: .65rem 2.25rem .65rem 1.5rem;
+  color: var(--text-secondary);
+  background-color: white;
+  font-family: var(--font-body);
+  font-size: 1rem; 
+  border: 1px solid #2a2a2a55;
+  border-right: none;
+  border-radius: .75rem 0 0 .75rem;
+  outline: none;
+}

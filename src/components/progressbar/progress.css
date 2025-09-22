@@ -1,0 +1,27 @@
+.progress{
+    width: clamp(14rem, 28vw, 28rem);
+    margin-top: clamp(1rem, 4vw, 2rem);
+    padding-left: var(--pad-left);
+    padding-right: var(--pad-right);
+}
+
+.progress__label{
+    margin: 0 0 .5rem 0;
+    color: var(--text-primary);
+    font: inherit;
+}
+
+.progress__track{
+    height: 0.65rem;
+    background: #d1d5db;
+    border-radius: 50rem;
+    overflow: hidden;
+    position: relative;
+}
+
+.progress__bar{
+    height: 100%;
+    background: var(--button-primary);
+    border-radius: inherit;
+    transition: width .3s ease;
+}

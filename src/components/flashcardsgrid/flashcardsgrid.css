@@ -1,0 +1,12 @@
+.cards {
+  display: grid;
+  gap: clamp(1rem, 3vw, 2rem);
+  row-gap: clamp(2rem, 4vw, 3rem);
+  padding-left: var(--pad-left);
+  padding-right: var(--pad-right);
+  margin-top: clamp(2rem, 4vw, 3rem);
+  grid-template-columns: repeat(auto-fill, 20rem);
+
+  justify-items: center;
+  align-items: start;
+}

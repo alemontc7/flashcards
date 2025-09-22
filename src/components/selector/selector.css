@@ -1,0 +1,10 @@
+.controls__select{
+  appearance: none;
+  border: .5px solid #2a2a2a55;
+  border-radius: .625rem;
+  padding: .65rem 2.25rem .65rem 1.5rem;
+  color: var(--text-secondary);
+  background-color: white;
+  font-family: var(--font-body);
+  font-size: 1rem; 
+}

@@ -7,6 +7,7 @@ export interface Flashcard {
   topic: TopicKey;
   learned: boolean;
   createdAt: number;
+  readonly?: boolean;
 }
 
 export type NewFlashcardInput = {

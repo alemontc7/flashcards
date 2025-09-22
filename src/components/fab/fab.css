@@ -1,0 +1,37 @@
+.fab{
+  position: fixed;
+  z-index: 1000;
+
+  width:  clamp(2.75rem, 8vw, 3.5rem);
+  height: clamp(2.75rem, 8vw, 3.5rem);
+  border-radius: 50%;
+
+  display: grid;
+  place-items: center;
+  border: none;
+  background: var(--button-primary);
+  color: #fff;
+  font: inherit;
+  font-size: clamp(1.25rem, 4.5vw, 1.75rem);
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 8px 24px grey;
+  transition: transform .06s, box-shadow .2s, background-color .2s;
+}
+
+.fab:hover{ 
+    background: var(--button-primary-hover); 
+}
+.fab:active{ 
+    transform: translateY(1px); 
+}
+.fab:focus-visible{
+  outline: none;
+  box-shadow: 0 0 0 3px grey;
+}
+
+.fab--bl{
+  left:  var(--pad-left);
+  bottom: var(--pad-bottom);
+}
+

@@ -1,0 +1,38 @@
+.btn{
+  font-family: var(--font-body);
+  font-size: 1rem;
+  border: none;
+  padding: .65rem 1rem;
+  transition: background-color .2s, box-shadow .2s, transform .06s;
+}
+
+.btn--primary{
+  background: var(--button-primary);
+  color: white;
+  border-radius: .75rem;
+}
+
+
+.btn--secondary{
+  background: var(--button-secondary);
+  color: white;
+  border-radius: .75rem;
+}
+
+.btn--primary:hover{
+  background: var(--button-primary-hover, #55a2bd);
+}
+
+.btn--primary:active{
+  background: var(--button-primary-active, #3f88a1);
+}
+
+.btn:focus-visible{
+  outline: none;
+  box-shadow: 0 0 0 3px #1f6f8e33;
+}
+
+.controls__submit{
+  border-radius: 0 .75rem .75rem 0;
+  border-left: none;  
+}

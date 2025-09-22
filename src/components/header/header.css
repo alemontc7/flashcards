@@ -1,0 +1,13 @@
+.app-header{
+  padding-top: var(--pad-top);
+  padding-right: var(--pad-right);
+  padding-bottom: var(--pad-bottom);
+  padding-left: var(--pad-left);
+}
+
+.app-header__brand{
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--brand-size);
+  font-weight: 700;
+}

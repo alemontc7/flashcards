@@ -1,1 +1,35 @@
-body{ margin:0; font-family:system-ui, "Inter", sans-serif; background:#f5f7fb; color:#0f172a; }
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap');
+
+:root{
+  --font-body: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --font-display: "Merriweather", Georgia, "Times New Roman", serif;
+
+  --pad-left: clamp(2rem, 5vw, 5rem);
+  --pad-top: clamp(2rem, 3.5vw, 5rem);
+  --pad-right: clamp(2rem, 3.5vw, 5rem); 
+  --pad-bottom: clamp(1rem, 2.5vw, 1.5rem);
+  --brand-size: clamp(1.25rem, 1rem + 1.2vw, 2.5rem);
+  --text-secondary: #919191;
+  --text-primary: black;
+  --button-primary: #4A97B3;
+  --button-secondary: #90558C;
+  --bg: #EFEFEF;
+  --button-primary-hover: color-mix(in srgb, var(--button-primary), white 10%);
+  --button-primary-active: color-mix(in srgb, var(--button-primary), black 12%);
+  --tag-math: #90558C;
+  --tag-programming: #4A97B3;
+  --tag-history: #D97E4A;
+  --three-dots-color: #D9D9D9;
+  --card-bg-color: #fff;
+  --text-color: #000;
+}
+
+* { 
+  box-sizing: border-box; 
+}
+
+body { 
+  margin: 0; 
+  font-family: var(--font-body);
+  background-color: var(--bg);
+}

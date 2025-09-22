@@ -1,0 +1,17 @@
+.controls{
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: clamp(1rem, 4vw, 2rem);
+  padding-left: var(--pad-left);
+  padding-right: var(--pad-right);
+}
+
+.controls__spacer{
+  flex: 1 1 auto;
+  min-width: clamp(1rem, 6vw, 6rem);
+}
+
+@media (max-width: 520px){
+  .controls__mode{ width: 100%; }
+}
